@@ -6,7 +6,7 @@ function encriptar()
 
     textoe = document.getElementById("textoe").value;
     
-    document.getElementById("rta").innerHTML = "Respuesta " + textoe;
+    document.getElementById("rta").innerHTML = "La Respuesta es " + textoe;
 
     valorn = Number(document.getElementById("valorn").value);  
     document.getElementById("rta").innerHTML += "<br>Valorn " + valorn;
