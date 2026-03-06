@@ -6,11 +6,11 @@ function encriptar()
 
     textoe = document.getElementById("textoe").value;
     
-    document.getElementById("rta").innerHTML = "Respuesta" + textoe;
+    document.getElementById("rta").innerHTML = "Respuesta " + textoe;
 
     valorn = Number(document.getElementById("valorn").value);  
-    document.getElementById("rta").innerHTML =  document.getElementById("rta").innerHTML= "<br>Valor n " + valorn;
+    document.getElementById("rta").innerHTML += "<br>Valorn " + valorn;
 
     valore = Number(document.getElementById("valore").value);  
-    document.getElementById("rta").innerHTML = document.getElementById("rta").innerHTML=  "<br>Valor e " + valore;
+    document.getElementById("rta").innerHTML += "<br>Valore " + valore;
 }
